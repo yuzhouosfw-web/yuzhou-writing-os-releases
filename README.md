@@ -82,13 +82,13 @@
 
 ## 如何更新
 
-当前正式版为 1.3.7。番茄钟支持跨页计时和到时提醒，与写稿重叠的时段只计一次。分类可改名和移动条目，沉浸写作可同时查看资料和 AI 浮窗，时间线支持短年份。[查看 1.3.7 更新说明](https://github.com/yuzhouosfw-web/yuzhou-writing-os-releases/releases/tag/1.3.7)
+当前正式版为 1.3.8。人物构建器可为推荐内容补写人物描写，并可查看词典原句或与 AI 讨论人物写法。词典追加结果会保留阅读位置，旧章节和复制章节可正确关联故事时间线。[查看 1.3.8 更新说明](https://github.com/yuzhouosfw-web/yuzhou-writing-os-releases/releases/tag/1.3.8)
 
 在 **语宙设置 → 更新 → 检查更新 → 下载并安装** 中操作，安装完成后重启 Obsidian，使新版程序生效。更新只替换插件程序文件，保留原有文稿、项目资料、个人设置与激活信息。
 
 [查看最新正式版本](https://github.com/yuzhouosfw-web/yuzhou-writing-os-releases/releases/latest) · [查看全部版本](https://github.com/yuzhouosfw-web/yuzhou-writing-os-releases/releases)
 
-从 1.3.7 起，插件优先从北京检查和下载更新。使用 1.3.5 或 1.3.6 时，若无法连接 GitHub，可从北京下载手动更新包。解压后在原仓库选择「从文件安装」，安装完成后重启 Obsidian。[北京手动更新包](https://yuzhou-updates-1368236393.cos.ap-beijing.myqcloud.com/updates/manual/Yuzhou-1.3.7.zip)
+从 1.3.7 起，插件优先从北京检查和下载更新。使用 1.3.5 或 1.3.6 时，若无法连接 GitHub，可从北京下载手动更新包。解压后在原仓库选择「从文件安装」，安装完成后重启 Obsidian。[北京手动更新包](https://yuzhou-updates-1368236393.cos.ap-beijing.myqcloud.com/updates/manual/Yuzhou-1.3.8.zip)
 
 Release 中的 `yuzhou-update.json` 与 `yuzhou-update.bin` 由插件更新器配套使用，不是首次安装的完整仓库包；GitHub 自动显示的 `Source code` 压缩包也不能代替完整产品包。
 
