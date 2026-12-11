@@ -82,13 +82,13 @@
 
 ## 如何更新
 
-当前正式版为 1.3.9。新增人物速记本、摘录分组和多标签、跨分类查词、AI 对话分屏与稿纸文字锁定。灵感池支持分类整理，项目便签支持自定义颜色。[查看 1.3.9 更新说明](https://github.com/yuzhouosfw-web/yuzhou-writing-os-releases/releases/tag/1.3.9)
+当前正式版为 1.3.10。优化多项目仓库打开速度，修复沉浸写作切章与格式栏、笔记保存、地图换图和老版本升级。[查看 1.3.10 更新说明](https://github.com/yuzhouosfw-web/yuzhou-writing-os-releases/releases/tag/1.3.10)
 
 在 **语宙设置 → 更新 → 检查更新 → 下载并安装** 中操作，安装完成后重启 Obsidian，使新版程序生效。更新只替换插件程序文件，保留原有文稿、项目资料、个人设置与激活信息。
 
 [查看最新正式版本](https://github.com/yuzhouosfw-web/yuzhou-writing-os-releases/releases/latest) · [查看全部版本](https://github.com/yuzhouosfw-web/yuzhou-writing-os-releases/releases)
 
-从 1.3.7 起，插件优先从北京检查和下载更新。使用 1.3.5 或 1.3.6 时，若无法连接 GitHub，可从北京下载手动更新包。解压后在原仓库选择「从文件安装」，安装完成后重启 Obsidian。[北京手动更新包](https://yuzhou-updates-1368236393.cos.ap-beijing.myqcloud.com/updates/manual/Yuzhou-1.3.9.zip)
+从 1.3.7 起，插件优先从北京检查和下载更新。使用 1.3.5 或 1.3.6 时，若无法连接 GitHub，可从北京下载手动更新包。解压后在原仓库选择「从文件安装」，安装完成后重启 Obsidian。[北京手动更新包](https://yuzhou-updates-1368236393.cos.ap-beijing.myqcloud.com/updates/manual/Yuzhou-1.3.10.zip)
 
 Release 中的 `yuzhou-update.json` 与 `yuzhou-update.bin` 由插件更新器配套使用，不是首次安装的完整仓库包；GitHub 自动显示的 `Source code` 压缩包也不能代替完整产品包。
 
